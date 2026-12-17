@@ -1,0 +1,10 @@
+type: embed
+
+colour: orange
+embed:
+    title: Bulk Mod Updates
+---
+
+Updating mods in bulk can break existing instances or corrupt worlds because mod updates do not always release at the same pace or stay compatible with one another.
+
+Update mods one at a time, check mod compatibility before updating, and back up your instance or world first.
