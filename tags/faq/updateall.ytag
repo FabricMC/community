@@ -5,6 +5,6 @@ embed:
     title: Bulk Mod Updates
 ---
 
-Updating mods in bulk can break existing instances or corrupt worlds because mod updates do not always release at the same pace or stay compatible with one another.
+Updating mods in bulk can break existing instances or corrupt worlds because mod updates do not always release at the same pace or stay compatible with one another. This includes updating to a new version of Minecraft, as mods take time to receive updates and may not support the new version yet.
 
 Update mods one at a time, check mod compatibility before updating, and back up your instance or world first.
